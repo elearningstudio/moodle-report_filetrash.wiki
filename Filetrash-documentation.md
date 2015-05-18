@@ -14,7 +14,7 @@ Please ensure that your hardware and software complies with 'Requirements' in 'I
 Installation
 ============
 
-** This plugin requires the fileinfo PHP extension **
+**This plugin requires the fileinfo PHP extension**
 
  1. Ensure you have the version of Moodle as stated above in 'Required version of Moodle'.  This is essential as the
     format relies on underlying core code that is out of my control.
